@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, X, Mail, Phone } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import logo from "@/assets/digitek_log.png";
 
 const navLinks = [
   { label: "Home", path: "/" },
@@ -37,10 +38,11 @@ const Navbar = () => {
       <nav className="sticky top-0 z-50 bg-card/95 backdrop-blur-md border-b border-border shadow-card">
         <div className="container mx-auto px-4 flex items-center justify-between h-16 md:h-20">
           <Link to="/" className="flex items-center gap-2">
+            <img src={logo} alt="DigiTekEra logo" className="h-8 md:h-10 w-auto" />
             <span className="font-heading text-xl md:text-2xl font-bold text-primary">
-              Digi<span className="text-gradient">Tek</span>Era
+              Digi<span className="text-gradient">Tek</span>Era{" "}
+              <span className="font-heading text-xl md:text-2xl font-bold text-primary">Foundation</span>
             </span>
-            <span className="text-xs text-muted-foreground hidden md:block font-body">Foundation</span>
           </Link>
 
           {/* Desktop links */}
