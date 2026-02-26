@@ -4,8 +4,8 @@ import { CheckCircle, ArrowRight, Star } from "lucide-react";
 import Layout from "@/components/Layout";
 import SectionHeading from "@/components/SectionHeading";
 import heroEvents from "@/assets/hero-events.jpg";
-import weddingEvent from "@/assets/wedding-event.jpg";
 import corporateEvent from "@/assets/corporate-event.jpg";
+import eventBanner from "@/assets/eventbannner.jpg";
 
 const eventTypes = [
   {
@@ -19,12 +19,6 @@ const eventTypes = [
     image: heroEvents,
     desc: "Grand award ceremonies that celebrate achievement with elegance. Complete stage design, AV production, and seamless coordination.",
     features: ["Stage Design", "AV Production", "Celebrity Management", "Red Carpet Setup"],
-  },
-  {
-    title: "Luxury Weddings",
-    image: weddingEvent,
-    desc: "Dream weddings brought to life with meticulous planning, exquisite décor, and flawless execution that creates unforgettable memories.",
-    features: ["Destination Weddings", "Theme Decoration", "Catering Management", "Entertainment"],
   },
 ];
 
@@ -41,8 +35,17 @@ const Events = () => {
   return (
     <Layout>
       {/* Hero */}
-      <section className="gradient-hero py-20">
-        <div className="container mx-auto px-4">
+      <section
+        className="py-20 relative"
+        style={{
+          backgroundImage: `url(${eventBanner})`,
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+          backgroundRepeat: "no-repeat",
+        }}
+      >
+        <div className="absolute inset-0 bg-black/50" />
+        <div className="relative z-10 container mx-auto px-4">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}

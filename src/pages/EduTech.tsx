@@ -6,6 +6,7 @@ import SectionHeading from "@/components/SectionHeading";
 import digitalInfluencer from "@/assets/digital-influencer.jpg";
 import digitalMarketing from "@/assets/digital-marketing.jpg";
 import mediaEditor from "@/assets/media-editor.jpg";
+import edutecBanner from "@/assets/edutecbanner.png";
 
 const courses = [
   {
@@ -62,7 +63,15 @@ const EduTech = () => {
   return (
     <Layout>
       {/* Hero */}
-      <section className="gradient-hero py-20">
+      <section
+        className="py-20"
+        style={{
+          backgroundImage: `linear-gradient(to right, rgba(0,0,0,0.72) 0%, rgba(0,0,0,0.45) 60%, rgba(0,0,0,0.15) 100%), url(${edutecBanner})`,
+          backgroundSize: "cover",
+          backgroundPosition: "center 70%",
+          backgroundRepeat: "no-repeat",
+        }}
+      >
         <div className="container mx-auto px-4">
           <motion.div
             initial={{ opacity: 0, y: 20 }}

@@ -3,7 +3,6 @@ import { motion } from "framer-motion";
 import { GraduationCap, Calendar, Users, Award, ArrowRight, CheckCircle } from "lucide-react";
 import Layout from "@/components/Layout";
 import SectionHeading from "@/components/SectionHeading";
-import heroEdutech from "@/assets/hero-edutech.jpg";
 import heroEvents from "@/assets/hero-events.jpg";
 
 const stats = [
@@ -93,7 +92,7 @@ const Index = () => {
               transition={{ duration: 0.5 }}
               className="group relative rounded-2xl overflow-hidden shadow-card hover:shadow-elevated transition-shadow duration-300"
             >
-              <img src={heroEdutech} alt="EduTech - Digital education courses" className="w-full h-72 object-cover" loading="lazy" />
+              <img src="https://media.istockphoto.com/id/1429635007/photo/female-instructor-teaching-mature-adult-students-in-the-classroom.jpg?s=612x612&w=0&k=20&c=Mkj-j8vYpwEZgtj5ErI7S96i7eZipowr2D4tMIw1vyE=" alt="EduTech - Digital education courses" className="w-full h-72 object-cover" loading="lazy" />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/40 to-transparent" />
               <div className="absolute bottom-0 p-8">
                 <div className="flex items-center gap-2 mb-3">
@@ -127,7 +126,7 @@ const Index = () => {
                   <span className="text-accent font-semibold text-sm">Events</span>
                 </div>
                 <h3 className="font-heading text-2xl font-bold text-primary-foreground mb-2">Event Management</h3>
-                <p className="text-primary-foreground/80 text-sm mb-4">Corporate events, award functions, luxury weddings, conferences, and school functions.</p>
+                <p className="text-primary-foreground/80 text-sm mb-4">Corporate events, award functions, conferences, and school functions.</p>
                 <Link
                   to="/events"
                   className="inline-flex items-center gap-2 text-accent text-sm font-semibold group-hover:gap-3 transition-all"

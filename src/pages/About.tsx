@@ -2,13 +2,21 @@ import { motion } from "framer-motion";
 import { Target, Eye, Heart, Users } from "lucide-react";
 import Layout from "@/components/Layout";
 import SectionHeading from "@/components/SectionHeading";
-import aboutTeam from "@/assets/about-team.jpg";
+import aboutUsBanner from "@/assets/aboutusbanner.jpg";
 
 const About = () => {
   return (
     <Layout>
       {/* Hero */}
-      <section className="gradient-hero py-20">
+      <section
+        className="py-20"
+        style={{
+          backgroundImage: `linear-gradient(to right, rgba(0,0,0,0.72) 0%, rgba(0,0,0,0.45) 60%, rgba(0,0,0,0.15) 100%), url(${aboutUsBanner})`,
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+          backgroundRepeat: "no-repeat",
+        }}
+      >
         <div className="container mx-auto px-4">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -33,13 +41,6 @@ const About = () => {
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <motion.div
-              initial={{ opacity: 0, x: -30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-            >
-              <img src={aboutTeam} alt="DigiTekEra Foundation team" className="rounded-2xl shadow-elevated w-full object-cover" loading="lazy" />
-            </motion.div>
-            <motion.div
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
@@ -49,7 +50,7 @@ const About = () => {
                 Founded with a vision to democratize digital education, DigiTekEra Foundation has been at the forefront of transforming how individuals learn and grow in the digital age. Our certification programs are designed to equip students with practical, industry-ready skills.
               </p>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                Beyond education, we bring the same passion and precision to event management — from grand corporate functions and award ceremonies to luxury weddings and school celebrations. Every event we manage is a testament to our commitment to excellence.
+                Beyond education, we bring the same passion and precision to event management — from grand corporate functions and award ceremonies to school celebrations. Every event we manage is a testament to our commitment to excellence.
               </p>
               <p className="text-muted-foreground leading-relaxed">
                 At DigiTekEra, we don't just teach or plan — we create experiences that transform careers and celebrate milestones.
