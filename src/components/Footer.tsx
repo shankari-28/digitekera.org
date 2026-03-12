@@ -105,8 +105,38 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="border-t border-primary-foreground/20 mt-12 pt-8 text-center text-primary-foreground/50 text-sm">
-          <p>© {new Date().getFullYear()} DigiTekEra Foundation. All rights reserved.</p>
+        <div className="border-t border-primary-foreground/20 mt-12 pt-8">
+          <div className="text-center text-primary-foreground/50 text-sm mb-6">
+            <p>© {new Date().getFullYear()} DigiTekEra Foundation. All rights reserved.</p>
+          </div>
+          
+          {/* Legal Links */}
+          <div className="border-t border-primary-foreground/20 pt-6 flex flex-wrap justify-center gap-6">
+            <Link
+              to="/legal#privacy"
+              className="text-primary-foreground/70 hover:text-accent transition-colors text-sm"
+            >
+              Privacy Policy
+            </Link>
+            <Link
+              to="/legal#terms"
+              className="text-primary-foreground/70 hover:text-accent transition-colors text-sm"
+            >
+              Terms & Conditions
+            </Link>
+            <Link
+              to="/legal#disclaimer"
+              className="text-primary-foreground/70 hover:text-accent transition-colors text-sm"
+            >
+              Disclaimer
+            </Link>
+            <Link
+              to="/legal#refund"
+              className="text-primary-foreground/70 hover:text-accent transition-colors text-sm"
+            >
+              Refund Policy
+            </Link>
+          </div>
         </div>
       </div>
     </footer>
